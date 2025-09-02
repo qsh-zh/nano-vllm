@@ -184,6 +184,9 @@ cython_debug/
 # Ruff stuff:
 .ruff_cache/
 
+# PyTorch compilation debug files
+torch_compile_debug/
+
 # PyPI configuration file
 .pypirc
 
